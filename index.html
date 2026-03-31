@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Small Green Circle Generator</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      overflow: hidden;
+      position: relative;
+      background-color: #000000; /* Black background */
+    }
+
+    #generateBtn {
+      position: absolute; +
+      top: 20px;
+      left: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: white;
+      color: #000000;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+<button id="generateBtn">Generate Small Green Circle</button>
+
+<script>
+  const btn = document.getElementById('generateBtn');
+
+  btn.addEventListener('click', () => {
+    const circle = document.createElement('div');
+    const size = Math.random() * 30 + 10; // size between 10px and 40px
+    const x = Math.random() * (window.innerWidth - size);
+    const y = Math.random() * (window.innerHeight - size);
+
+    const greenShade = `hsl(120, ${Math.random() * 40 + 60}%, ${Math.random() * 30 + 40}%)`;
+
+    circle.className = 'circle';
+    circle.style.width = size + 'px';
+    circle.style.height = size + 'px';
+    circle.style.left = x + 'px';
+    circle.style.top = y + 'px';
+    circle.style.backgroundColor = greenShade;
+
+    document.body.appendChild(circle);
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Sr. React Developer",
+      "salary": 50000,
+      "location": "London UK"
+    },
+    {
+      "id": 2,
+      "title": "Frontend Developer",
+      "salary": 40000,
+      "location": "San Francisco US"
+    },
+    {
+      "id": 3,
+      "title": "Full Stack Developer",
+      "salary": 60000,
+      "location": "Bangalore IN"
+    },
+    {
+      "id": 4,
+      "title": "Backend Engineer",
+      "salary": 55000,
+      "location": "Berlin DE"
+    },
+    {
+      "id": 5,
+      "title": "UI/UX Designer",
+      "salary": 45000,
+      "location": "Toronto CA"
+    },
+    {
+      "id": 6,
+      "title": "DevOps Engineer",
+      "salary": 65000,
+      "location": "Sydney AU"
+    },
+    {
+      "id": 7,
+      "title": "Mobile App Developer",
+      "salary": 48000,
+      "location": "Dubai UAE"
+    },
+    {
+      "id": 8,
+      "title": "Data Scientist",
+      "salary": 70000,
+      "location": "New York US"
+    },
+    {
+      "id": 9,
+      "title": "Machine Learning Engineer",
+      "salary": 75000,
+      "location": "Singapore SG"
+    },
+    {
+      "id": 10,
+      "title": "Cloud Architect",
+      "salary": 80000,
+      "location": "Amsterdam NL"
+    }
+  ]
+}

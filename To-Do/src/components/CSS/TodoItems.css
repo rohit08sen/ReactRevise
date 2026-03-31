@@ -1,0 +1,22 @@
+.todoitems{
+  display: flex;
+  justify-content: space-between;
+  padding: 60px 0;
+  align-items: center;
+  /* border: 1px solid peru; */
+  height: .25px;
+}
+
+.todoitems-container{
+  display: flex;
+  
+}
+.todoitems-text{
+  padding-left: 16px;
+  color: #404044;
+  font-size: 22px;
+}
+.todoitems-cross{
+  cursor: pointer;
+  padding-right: 25px;
+}
